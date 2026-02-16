@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.venv/
+venv/
+env/
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Outputs / temp
+outputs/
+*.zip
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
